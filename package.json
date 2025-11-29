@@ -1,0 +1,12 @@
+{
+  "name": "flutter-automatic-deploy",
+  "version": "0.0.0",
+  "description": "Native Automatic Deploy helper scripts for Xcode projects",
+  "main": "bump_version.js",
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "jsonwebtoken": "^9.0.2",
+    "axios": "^1.7.9"
+  }
+}
